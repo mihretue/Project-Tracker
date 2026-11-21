@@ -5,8 +5,8 @@
   "type": "module",
   "description": "React + Vite frontend for Tenant Project Tracker",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
